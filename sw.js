@@ -1,6 +1,6 @@
 /* Guarda la pantalla de acceso, iconos y librerías en el teléfono (la app en sí la entrega el servidor tras entrar).
    Siempre intenta la versión nueva primero; si no hay red, usa la guardada. */
-const CACHE = "dxb-garaje-v17";
+const CACHE = "dxb-garaje-v18";
 const ARCHIVOS = ["./", "index.html", "cargador.js", "cargador.css", "manifest.webmanifest", "logo.png", "icono-180.png", "icono-512.png", "icono-192.png", "icono-maskable-192.png", "icono-maskable-512.png", "lib/zxing.min.js", "lib/tesseract.min.js", "lib/jspdf.umd.min.js", "lib/pdf-lib.min.js", "lib/pdf.min.js", "lib/pdf.worker.min.js"];
 
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARCHIVOS))); self.skipWaiting(); });
